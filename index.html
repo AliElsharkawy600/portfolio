@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali Elsharkawy | Full-Stack Web Developer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./styles.css">
+    
+    <!-- Font Awesome for Icons (optional, but easy for social links) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="nav-logo">Ali Elsharkawy</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" aria-label="menu" role="button" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <img src="./images/profile.jpg" alt="Ali Elsharkawy Profile Picture" class="profile-img">
+                <h1 class="hero-title">Full-Stack Web Developer</h1>
+                <p class="hero-intro">
+                    Crafting clean, modern, and responsive web applications from front to back.
+                </p>
+                <a href="#" class="btn-primary">Download CV</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section content-section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>
+                    Hello! I'm Alex, a passionate web developer with a knack for building elegant and efficient digital experiences. With a strong foundation in both front-end and back-end technologies, I enjoy turning complex problems into simple, beautiful, and intuitive designs.
+                </p>
+                <p>
+                    <strong>Fun Fact:</strong> When I'm not coding, you can find me hiking remote trails or experimenting with new coffee brewing methods.
+                </p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section content-section">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x250/3498db/ffffff?text=Project+One" alt="Project One Screenshot" class="project-img">
+                    <div class="project-info">
+                        <h3 class="project-title">E-commerce Platform</h3>
+                        <p>A feature-rich online store built with Node.js and React.</p>
+                        <div class="tech-stack">
+                            <span>React</span><span>Node.js</span><span>Express</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="btn-secondary project-details-btn">View Details</button>
+                            <a href="#" target="_blank" class="github-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x250/2ecc71/ffffff?text=Project+Two" alt="Project Two Screenshot" class="project-img">
+                    <div class="project-info">
+                        <h3 class="project-title">Task Management App</h3>
+                        <p>A sleek and intuitive to-do list application for daily productivity.</p>
+                        <div class="tech-stack">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                        </div>
+                         <div class="project-links">
+                            <button class="btn-secondary project-details-btn">View Details</button>
+                            <a href="#" target="_blank" class="github-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                 <!-- Add more project cards as needed -->
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section content-section">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-list">
+                <div class="skill-item">HTML5</div>
+                <div class="skill-item">CSS3 & Flexbox/Grid</div>
+                <div class="skill-item">JavaScript (ES6+)</div>
+                <div class="skill-item">React</div>
+                <div class="skill-item">Node.js</div>
+                <div class="skill-item">Express</div>
+                <div class="skill-item">MongoDB</div>
+                <div class="skill-item">Git & GitHub</div>
+                <div class="skill-item">REST APIs</div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section content-section">
+            <h2 class="section-title">Get in Touch</h2>
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="#" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter Profile"><i class="fab fa-twitter"></i></a>
+        </div>
+        <p>&copy; 2025 Ali Elsharkawy. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2 id="modal-title">Project Title</h2>
+            <p id="modal-description">Detailed project description goes here...</p>
+        </div>
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
